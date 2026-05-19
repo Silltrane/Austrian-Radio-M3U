@@ -1,0 +1,23 @@
+#EXTM3U
+
+#EXTINF:-1, Hitradio Ö3 (192kbps)
+https://orf-live.ors-shoutcast.at/oe3-q2a.m3u
+
+#EXTINF:-1, Hitradio Ö3 (128kbps)
+https://orf-live.ors-shoutcast.at/oe3-q1a.m3u
+
+#EXTINF:-1, Radio FM4 (192kbps)
+https://orf-live.ors-shoutcast.at/fm4-q2a.m3u
+
+#EXTINF:-1, Radio Ö1 (192kbps)
+https://orf-live.ors-shoutcast.at/oe1-q2a.m3u
+
+#EXTINF:-1, Radio Wien (192kbps)
+https://ors-shoutcast.at
+
+#EXTINF:-1, Kronehit
+http://raj.krone.at:80/kronehit64.aac
+
+#EXTINF:-1, Kronehit 320kBit
+https://secureonair.krone.at/kronehit-ultra-hd.aac
+
